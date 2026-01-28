@@ -1,0 +1,92 @@
+body {
+  font-family: "Lato", sans-serif;
+  background: #fff;
+}
+
+.activity-card {
+  border: 2px solid #cfd8dc;
+  border-radius: 4px;
+}
+.activity-card .activity-header {
+  background: #f7f7f7;
+  padding: 14px 18px;
+}
+.activity-card .activity-header h5 {
+  color: #9aa31a;
+  font-weight: 600;
+}
+.activity-card .activity-header .add-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  border: none;
+  color: #9aa31a;
+  font-size: 18px;
+}
+
+.activity-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.activity-item.done .activity-title,
+.activity-item.done .activity-sub {
+  opacity: 0.6;
+}
+.activity-item .activity-title {
+  font-weight: 600;
+  color: #333;
+}
+.activity-item .activity-sub {
+  font-size: 13px;
+  color: #888;
+}
+.activity-item .actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.activity-item .actions .done-icon {
+  background: #9aa31a;
+  color: #fff;
+  border-radius: 50%;
+  padding: 6px;
+  font-size: 12px;
+}
+.activity-item .actions .fa-ellipsis-v {
+  color: #9aa31a;
+  cursor: pointer;
+}
+
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.custom-modal-header {
+  background: linear-gradient(to right, #9aa31a, rgb(195.5555555556, 206.9841269841, 33.0158730159));
+  color: #fff;
+}
+
+.custom-input {
+  border: none;
+  border-bottom: 1px solid #e5e5e5;
+  border-radius: 0;
+  margin-bottom: 20px;
+}
+.custom-input:focus {
+  box-shadow: none;
+  border-color: #9aa31a;
+}
+
+.btn-custom {
+  background: #9aa31a;
+  color: #fff;
+}
+
+.btn-outline-custom {
+  border: 1px solid #9aa31a;
+  color: #9aa31a;
+}

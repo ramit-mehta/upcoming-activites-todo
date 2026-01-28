@@ -1,0 +1,116 @@
+// VARIABLES
+$primary: #9aa31a;
+$border: #e5e5e5;
+$text-dark: #333;
+$text-light: #888;
+
+// GLOBAL
+body {
+  font-family: "Lato", sans-serif;
+  background: #fff;
+}
+
+// CARD
+.activity-card {
+  border: 2px solid #cfd8dc;
+  border-radius: 4px;
+
+  .activity-header {
+    background: #f7f7f7;
+    padding: 14px 18px;
+
+    h5 {
+      color: $primary;
+      font-weight: 600;
+    }
+
+    .add-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #e0e0e0;
+      border: none;
+      color: $primary;
+      font-size: 18px;
+    }
+  }
+}
+
+// LIST ITEM
+.activity-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border-bottom: 1px solid $border;
+
+  &.done {
+    .activity-title,
+    .activity-sub {
+      opacity: 0.6;
+    }
+  }
+
+  .activity-title {
+    font-weight: 600;
+    color: $text-dark;
+  }
+
+  .activity-sub {
+    font-size: 13px;
+    color: $text-light;
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    .done-icon {
+      background: $primary;
+      color: #fff;
+      border-radius: 50%;
+      padding: 6px;
+      font-size: 12px;
+    }
+
+    .fa-ellipsis-v {
+      color: $primary;
+      cursor: pointer;
+    }
+  }
+}
+
+// DROPDOWN FIX
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+// MODAL
+.custom-modal-header {
+  background: linear-gradient(to right, $primary, lighten($primary, 10%));
+  color: #fff;
+}
+
+.custom-input {
+  border: none;
+  border-bottom: 1px solid $border;
+  border-radius: 0;
+  margin-bottom: 20px;
+
+  &:focus {
+    box-shadow: none;
+    border-color: $primary;
+  }
+}
+
+// BUTTONS
+.btn-custom {
+  background: $primary;
+  color: #fff;
+}
+
+.btn-outline-custom {
+  border: 1px solid $primary;
+  color: $primary;
+}
